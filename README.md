@@ -4,7 +4,7 @@ Fondateur de PlantAcademia. Apprenti ingénieur en amélioration continue, en al
 
 Je crée **PlantAcademia**, un jeu sérieux où les étudiants apprennent le génie industriel en le pratiquant : 100 défis dans une usine en 3D.
 
-![Image du film de présentation de PlantAcademia : le même défi, avec d'autres chiffres pour deux voisins](img/film-affiche.jpg)
+![Image du film de présentation de PlantAcademia : le même défi, avec d'autres chiffres pour deux voisins](film-affiche.jpg)
 
 - [Mon portfolio](https://clariandns.github.io/)
 - [plantacademia.com](https://plantacademia.com)
