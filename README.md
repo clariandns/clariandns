@@ -25,6 +25,13 @@ On apprend le takt, le kanban ou le MRP sur des exercices. On les comprend vraim
 - Génie industriel : j'ai conçu les 100 scénarios à partir des méthodes du génie industriel, avec des données réalistes et une correction qui accepte toute réponse professionnellement défendable.
 - Logiciel : j'ai piloté le développement de bout en bout, de l'usine en 3D à la plateforme en ligne (TypeScript, React, three.js, Node.js, SQLite).
 
+### Autres projets : industrie, données et gouvernance
+
+- [trs-conditionnement](https://github.com/clariandns/trs-conditionnement) : dashboard TRS d'une ligne de conditionnement, calculé seulement sur des données contrôlées par un dictionnaire de données.
+- [nis2-autoevaluation](https://github.com/clariandns/nis2-autoevaluation) : trente questions sur les dix mesures de la directive NIS2, un score de maturité et un plan d'action priorisé pour un site industriel.
+- [capa-non-conformites](https://github.com/clariandns/capa-non-conformites) : suivi des non-conformités avec 5 pourquoi, droits par rôle et journal d'audit non modifiable.
+- [terrorisme-gtd](https://github.com/clariandns/terrorisme-gtd) : analyse de 181 691 attaques de la Global Terrorism Database et dashboard pour les explorer.
+
 ### Me joindre
 
 Démonstration de 20 minutes en visio : contact@plantacademia.com. Mon profil [LinkedIn](https://www.linkedin.com/in/clarian-denis-160516253/).
@@ -50,6 +57,13 @@ I am building **PlantAcademia**, a serious game where students learn industrial 
 - A certificate verifiable online, issued in a supervised session (private certificate, not registered in France's RNCP or Répertoire spécifique).
 - In French and English, in the browser, with nothing to install.
 - Over 2,000 automated tests.
+
+### Other projects: industry, data and governance
+
+- [trs-conditionnement](https://github.com/clariandns/trs-conditionnement): OEE dashboard for a packaging line, computed only on data checked against a data dictionary.
+- [nis2-autoevaluation](https://github.com/clariandns/nis2-autoevaluation): thirty questions on the ten NIS2 measures, a maturity score and a prioritised action plan for an industrial site.
+- [capa-non-conformites](https://github.com/clariandns/capa-non-conformites): non-conformity tracking with 5 Whys, role-based rights and an append-only audit log.
+- [terrorisme-gtd](https://github.com/clariandns/terrorisme-gtd): analysis of 181,691 attacks from the Global Terrorism Database, with a dashboard to explore them.
 
 20-minute demo by video call: contact@plantacademia.com. My [LinkedIn](https://www.linkedin.com/in/clarian-denis-160516253/) profile.
 
