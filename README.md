@@ -1,8 +1,8 @@
 ## Clarian Denis
 
-Fondateur de PlantAcademia. Apprenti ingénieur en amélioration continue, en alternance dans l'industrie.
+Fondateur de PlantAcademia. Élève ingénieur en alternance en amélioration continue, dans l'industrie.
 
-Je crée **PlantAcademia**, un jeu sérieux où les étudiants apprennent le génie industriel en le pratiquant : 100 défis dans une usine en 3D.
+Je crée **PlantAcademia**, un jeu sérieux où les étudiants apprennent en pratiquant : 100 mini TP de génie industriel, dont 20 missions en 3D.
 
 ![Image du film de présentation de PlantAcademia : le même défi, avec d'autres chiffres pour deux étudiants](film-affiche.jpg)
 
@@ -35,9 +35,9 @@ Mentions légales : https://clariandns.github.io/#mentions
 
 ## Clarian Denis (English)
 
-Founder of PlantAcademia. Continuous improvement engineering apprentice, working in industry.
+Founder of PlantAcademia. Work-study engineering student in continuous improvement, working in industry.
 
-I am building **PlantAcademia**, a serious game where students learn industrial engineering by practising it: 100 challenges in a 3D plant.
+I am building **PlantAcademia**, a serious game where students learn by practising: 100 short industrial engineering practicals, including 20 missions in 3D.
 
 - [My portfolio](https://clariandns.github.io/en/)
 - [plantacademia.com](https://plantacademia.com)
